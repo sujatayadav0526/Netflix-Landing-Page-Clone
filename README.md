@@ -12,7 +12,7 @@ A Netflix-inspired landing page built using HTML and CSS. The project features a
 
 ## Technologies Used
 
-- HTML5
+- HTML
 - CSS
 
 ## Preview
